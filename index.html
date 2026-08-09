@@ -2952,42 +2952,42 @@ function loadPage(page){
       '<p style="color:#9CA3AF;font-size:13px;margin-bottom:20px">Manage doctors and receptionists in '+clinicName+'</p>'+
       '<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px">'+
         // Add Doctor form
-        '<div style="background:#fff;border-radius:14px;border:1px solid var(--border);padding:20px;box-shadow:var(--shadow)">'+
-          '<div style="display:flex;align-items:center;gap:8px;margin-bottom:14px">'+
-            '<div style="width:32px;height:32px;background:#EEF2FF;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px">👨‍⚕️</div>'+
-            '<div style="font-size:14px;font-weight:700;color:#0D1117">Add Doctor</div>'+
+        '<div style="background:rgba(255,255,255,0.95);border-radius:16px;border:1px solid rgba(255,255,255,0.2);padding:20px;box-shadow:0 4px 16px rgba(0,0,0,0.12);border-top:3px solid '+ROLE_COLORS.doctor+'">'+
+          '<div style="display:flex;align-items:center;gap:10px;margin-bottom:16px">'+
+            '<div style="width:36px;height:36px;background:#EEF2FF;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px">👨‍⚕️</div>'+
+            '<div style="font-size:14px;font-weight:800;color:'+ROLE_COLORS.doctor+'">Add Doctor</div>'+
           '</div>'+
-          '<input type="text" id="ca-doc-name" placeholder="Full name *" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="text" id="ca-doc-specialty" placeholder="Specialty" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="text" id="ca-doc-city" placeholder="City" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="text" id="ca-doc-user" placeholder="Username (e.g. dr.smith)" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="password" id="ca-doc-pass" placeholder="Password" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:12px;box-sizing:border-box"/>'+
+          '<input type="text" id="ca-doc-name" placeholder="Full name *" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="text" id="ca-doc-specialty" placeholder="Specialty" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="text" id="ca-doc-city" placeholder="City" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="text" id="ca-doc-user" placeholder="Username (e.g. dr.smith)" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="password" id="ca-doc-pass" placeholder="Password" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:12px;box-sizing:border-box;background:#FAFBFC"/>'+
           '<div id="ca-doc-err" style="display:none;font-size:12px;margin-bottom:8px"></div>'+
-          '<button onclick="caAddDoctor()" style="width:100%;padding:11px;background:linear-gradient(135deg,#1A3A5C,#2563A8);color:#fff;border:none;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer">Add Doctor</button>'+
+          '<button onclick="caAddDoctor()" style="width:100%;padding:12px;background:linear-gradient(135deg,#1A3A5C,#2563A8);color:#fff;border:none;border-radius:12px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(21,101,192,0.3)">Add Doctor</button>'+
         '</div>'+
         // Add Receptionist form
-        '<div style="background:#fff;border-radius:14px;border:1px solid var(--border);padding:20px;box-shadow:var(--shadow)">'+
-          '<div style="display:flex;align-items:center;gap:8px;margin-bottom:14px">'+
-            '<div style="width:32px;height:32px;background:#FEF3C7;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px">🧑‍💼</div>'+
-            '<div style="font-size:14px;font-weight:700;color:#0D1117">Add Receptionist</div>'+
+        '<div style="background:rgba(255,255,255,0.95);border-radius:16px;border:1px solid rgba(255,255,255,0.2);padding:20px;box-shadow:0 4px 16px rgba(0,0,0,0.12);border-top:3px solid '+ROLE_COLORS.receptionist+'">'+
+          '<div style="display:flex;align-items:center;gap:10px;margin-bottom:16px">'+
+            '<div style="width:36px;height:36px;background:#ECFDF5;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px">🧑‍💼</div>'+
+            '<div style="font-size:14px;font-weight:800;color:'+ROLE_COLORS.receptionist+'">Add Receptionist</div>'+
           '</div>'+
-          '<input type="text" id="ca-rec-name" placeholder="Full name *" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="text" id="ca-rec-docid" placeholder="Doctor username *" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="text" id="ca-rec-user" placeholder="Username (e.g. sara.recep)" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="password" id="ca-rec-pass" placeholder="Password" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:12px;box-sizing:border-box"/>'+
+          '<input type="text" id="ca-rec-name" placeholder="Full name *" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="text" id="ca-rec-docid" placeholder="Doctor username *" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="text" id="ca-rec-user" placeholder="Username (e.g. sara.recep)" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="password" id="ca-rec-pass" placeholder="Password" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:12px;box-sizing:border-box;background:#FAFBFC"/>'+
           '<div id="ca-rec-err" style="display:none;font-size:12px;margin-bottom:8px"></div>'+
-          '<button onclick="caAddReceptionist()" style="width:100%;padding:11px;background:linear-gradient(135deg,'+ROLE_COLORS.receptionist+','+ROLE_COLORS.receptionist+'CC);color:#fff;border:none;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer">Add Receptionist</button>'+
+          '<button onclick="caAddReceptionist()" style="width:100%;padding:12px;background:linear-gradient(135deg,'+ROLE_COLORS.receptionist+','+ROLE_COLORS.receptionist+'CC);color:#fff;border:none;border-radius:12px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(16,185,129,0.3)">Add Receptionist</button>'+
         '</div>'+
-        '<div style="background:#fff;border-radius:14px;border:1px solid var(--border);padding:20px;box-shadow:var(--shadow)">'+
-          '<div style="display:flex;align-items:center;gap:8px;margin-bottom:14px">'+
-            '<div style="width:32px;height:32px;background:#ECFEFF;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px">🧪</div>'+
-            '<div style="font-size:14px;font-weight:700;color:#0D1117">Add Lab Tech</div>'+
+        '<div style="background:rgba(255,255,255,0.95);border-radius:16px;border:1px solid rgba(255,255,255,0.2);padding:20px;box-shadow:0 4px 16px rgba(0,0,0,0.12);border-top:3px solid '+ROLE_COLORS.labtech+'">'+
+          '<div style="display:flex;align-items:center;gap:10px;margin-bottom:16px">'+
+            '<div style="width:36px;height:36px;background:#ECFEFF;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px">🧪</div>'+
+            '<div style="font-size:14px;font-weight:800;color:'+ROLE_COLORS.labtech+'">Add Lab Tech</div>'+
           '</div>'+
-          '<input type="text" id="ca-lt-name" placeholder="Full name *" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="text" id="ca-lt-user" placeholder="Username (e.g. lab.tech1)" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box"/>'+
-          '<input type="password" id="ca-lt-pass" placeholder="Password" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:10px;font-size:13px;outline:none;margin-bottom:12px;box-sizing:border-box"/>'+
+          '<input type="text" id="ca-lt-name" placeholder="Full name *" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="text" id="ca-lt-user" placeholder="Username (e.g. lab.tech1)" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:8px;box-sizing:border-box;background:#FAFBFC"/>'+
+          '<input type="password" id="ca-lt-pass" placeholder="Password" style="width:100%;padding:10px 12px;border:1.5px solid #E5E9EF;border-radius:10px;font-size:13px;outline:none;margin-bottom:12px;box-sizing:border-box;background:#FAFBFC"/>'+
           '<div id="ca-lt-err" style="display:none;font-size:12px;margin-bottom:8px"></div>'+
-          '<button onclick="caAddLabTech()" style="width:100%;padding:11px;background:linear-gradient(135deg,#0891B2,#06B6D4);color:#fff;border:none;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer">Add Lab Tech</button>'+
+          '<button onclick="caAddLabTech()" style="width:100%;padding:12px;background:linear-gradient(135deg,'+ROLE_COLORS.labtech+','+ROLE_COLORS.labtech+'CC);color:#fff;border:none;border-radius:12px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(8,145,178,0.3)">Add Lab Tech</button>'+
         '</div>'+
       '</div>'+
       // Staff list
