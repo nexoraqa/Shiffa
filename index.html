@@ -187,13 +187,6 @@ body{background:var(--bg);min-height:100vh;color:var(--dark);-webkit-font-smooth
           <div style="font-size:12px;color:#9CA3AF;margin-top:1px">Doctor · Nurse · Admin · Lab Tech</div>
         </div>
       </div>
-      <div class="test-accounts" style="margin-bottom:14px">
-        <p>Quick Login:</p>
-        <div class="test-row">
-          <div><span class="test-info">👑 Younes</span><span class="test-user">@admin</span></div>
-          <button class="btn-use" onclick="fillUser('younes','younes')">Use</button>
-        </div>
-      </div>
       <div class="error-box" id="error-box"></div>
       <div class="field">
         <label>Username</label>
@@ -314,11 +307,6 @@ var retPatient  = null;
 // ═══════════════
 // LOGIN
 // ═══════════════
-function fillUser(u,p){
-  document.getElementById('inp-user').value=u;
-  document.getElementById('inp-pass').value=p;
-  document.getElementById('error-box').style.display='none';
-}
 function togglePass(){
   var i=document.getElementById('inp-pass');
   i.type=i.type==='password'?'text':'password';
